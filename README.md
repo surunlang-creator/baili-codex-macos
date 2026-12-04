@@ -1,14 +1,23 @@
 # 白璃 · Codex macOS 动态背景
 
-**[⬇ 下载白璃流光 v1.3.7 · Apple 芯片 Mac（约 79 MB）](https://github.com/surunlang-creator/baili-codex-macos/releases/download/1.3.7/Codex-Baili-Glow-v1.3.6-shared-library-8pets-arm64.zip)**
+**[⬇ 下载白璃流光 v1.3.10 · Apple 芯片 Mac（约 170 MB）](https://github.com/surunlang-creator/baili-codex-macos/releases/download/1.3.10/Codex-Baili-Glow-1.3.10-arm64.zip)**
 
-[本版 Release](https://github.com/surunlang-creator/baili-codex-macos/releases/tag/1.3.7) · [全部版本](https://github.com/surunlang-creator/baili-codex-macos/releases)
+[本版 Release](https://github.com/surunlang-creator/baili-codex-macos/releases/tag/1.3.10) · [全部版本](https://github.com/surunlang-creator/baili-codex-macos/releases)
 
 > 安装 App 请点上方下载按钮。GitHub 的 **Code → Download ZIP** 用于下载仓库源码。
 
 白璃流光为 macOS 上的 Codex 加入开场动画、动态壁纸、音乐播放器和互动桌宠。你可以为开场和工作背景分别选素材，也可以在聊天输入框旁打开流光设置。
 
 ![白璃动态背景演示](baili-demo.gif)
+
+## v1.3.10 · MOV 开场字幕修复
+
+- 开场动画支持 MP4、MOV 和 M4V。
+- 固定识别文件名以 `白璃_intro.MOV` 结尾的素材，包括软件导入后自动添加 UUID 的文件名。
+- `白璃_intro.MOV` 现在使用与原 MP4 相同的两段软件字幕，不需要把字幕烧录进视频。
+- 保留 v1.3.9 的推理滑块位置修复和八宠迈步版内容。
+
+安装包 SHA-256：`43d9d3508c6d381b1b83ed98f2353312d06f8d044432066459246c6f4984a366`
 
 ## v1.3.7 · 八只萌宠
 
